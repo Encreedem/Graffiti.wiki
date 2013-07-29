@@ -41,8 +41,10 @@ If you've done everything right in the previous 2 steps then this shouldn't be h
 * Create arrays for your lists.
 * Create functions for your buttons.
   
-***Variables and Sliders:***  
+**Variables and Sliders:**  
 When the window finishes loading then two functions get called: "getVariableValue(varID)" and "getSliderValue(sliderID)".  
 You can return a certain value depending on the object ID. This value will then get displayed on the screen. Note that the variable-value can be anything while the slider-value has to be a value between 0 (empty) and 100 (full).  
+
+**Buttons and Lists**  
 Creating the function for a button is almost as easy as creating a normal one. Instead of "function myFunction() CODE end" you have to write "function userFunctions.myFunction() CODE end"  
 It's almost similar with the list. Instead of "myList = { }" you have to write "userLists.myList = { string1, string2 }".  
