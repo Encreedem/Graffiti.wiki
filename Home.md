@@ -18,8 +18,8 @@ Graffiti is a ComputerCraft mod which allows you to create a GUI for your advanc
   
 **Instructions**
 * [How to create your own GUI](https://github.com/Encreedem/Graffiti/wiki/Editor)
-* [API](https://github.com/Encreedem/Graffiti/wiki/APIs)
-* [AddOn](https://github.com/Encreedem/Graffiti/wiki/AddOns)
+* [API](https://github.com/Encreedem/Graffiti/wiki/API)
+* [AddOn](https://github.com/Encreedem/Graffiti/wiki/AddOn)
 
 **Videos**
 * [Object overview](http://www.youtube.com/watch?v=FebXgbxbhN8)
