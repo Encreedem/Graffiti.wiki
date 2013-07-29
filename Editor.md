@@ -1,4 +1,4 @@
-The editor allows you to easily create, adapt and delete windows and its objects. To do this you have to follow those three steps:  
+The editor allows you to easily create, adapt and delete windows and its objects. To create a functional GUI you have to follow those three steps:  
 1. Design  
 2. Attributes  
 3. Coding  
