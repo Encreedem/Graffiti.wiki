@@ -2,10 +2,9 @@ Graffiti is a ComputerCraft mod which allows you to create a GUI for your advanc
 
 **Features**
 * Create an unlimited amount of windows.
-* Give each window a purpose by adding up to 6 different objects with only a few clicks!
+* Add many different objects to those windows (see "Supportet objects").
 * Easily change the design and attributes of each object.
-* Switch between windows using only one function.
-* Include AddOns for extended functionality. 
+* Switch between windows using only one function or a button.
 * Use an API to interact with the windows that have been created with the editor.
   
 **Supported objects**
@@ -19,7 +18,7 @@ Graffiti is a ComputerCraft mod which allows you to create a GUI for your advanc
 **Instructions**
 * [How to create your own GUI](https://github.com/Encreedem/Graffiti/wiki/Editor)
 * [API](https://github.com/Encreedem/Graffiti/wiki/API)
-* [AddOn](https://github.com/Encreedem/Graffiti/wiki/AddOn)
+* [AddOn](https://github.com/Encreedem/Graffiti/wiki/AddOn) (AddOn support has been removed since version 1.6)
 
 **Videos**
 * [Object overview](http://www.youtube.com/watch?v=FebXgbxbhN8)
