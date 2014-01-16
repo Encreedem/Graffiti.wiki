@@ -1,5 +1,7 @@
 Graffiti is a ComputerCraft mod which allows you to create a GUI for your advanced computer or monitor using an integrated editor.  
 
+Note: These instructions might not always be up to date. If you can't find something you are looking for then I would recommend you to go to my thread in the ComputerCraft forums.
+
 **Features**
 * Create an unlimited amount of windows.
 * Add many different objects to those windows (see "Supportet objects").
