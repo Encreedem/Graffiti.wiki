@@ -1,27 +1,9 @@
-Graffiti is a ComputerCraft mod which allows you to create a GUI for your advanced computer or monitor using an integrated editor.  
+**Graffiti is a GUI builder for ComputerCraft computers and monitors.** 
 
-**Note: These instructions are obsoltete! If you can't find something you are looking for then I would recommend you to go to my thread in the** [ComputerCraft Forums](http://www.computercraft.info/forums2/index.php?/topic/13944-graffiti-v171-the-first-ide-for-guis/)
+## Description
+"A graphical user interface builder (or GUI builder), also known as GUI designer, is a software development tool that simplifies the creation of GUIs by allowing the designer to arrange widgets using a drag-and-drop WYSIWYG editor. Without a GUI builder, a GUI must be built by manually specifying each widget's parameters in code, with no visual feedback until the program is run." - Wikipedia
 
-**Features**
-* Create an unlimited amount of windows.
-* Add many different objects to those windows (see "Supportet objects").
-* Easily change the design and attributes of each object.
-* Switch between windows using only one function or a button.
-* Use an API to interact with the windows that have been created with the editor.
-  
-**Supported objects**
-* Button: Use it to call functions or switch to another window.
-* Text: Boring old text.
-* Variable: It's text but you can dynamically assign a value. (e.g. the current time).
-* Slider: Like the variable but the value gets displayed as a beautiful, colorful stripe.
-* Input: Allows the user to enter some text which can be used by other functions.
-* List: self-explanatory
-  
-**Instructions**
-* [How to create your own GUI](https://github.com/Encreedem/Graffiti/wiki/Editor)
-* [API](https://github.com/Encreedem/Graffiti/wiki/API)
-* [AddOn](https://github.com/Encreedem/Graffiti/wiki/AddOn) (AddOn support has been removed since version 1.6)
-
-**Videos**
-* [Object overview](http://www.youtube.com/watch?v=FebXgbxbhN8)
-* [Editor tutorial](http://www.youtube.com/watch?v=urxOzGyaXTY)
+##Pages
+* How to make your first GUI
+* Make your GUI work
+* Objects
