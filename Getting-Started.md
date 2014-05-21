@@ -1,5 +1,5 @@
 ###Download
-If you don't know how to download Graffiti from pastebin then you can either to Google it or [try out this link explaining how to do so](http://lmgtfy.com/?q=computercraft+how+do+i+download+from+pastebin%3F).
+If you don't know how to download Graffiti from pastebin then you can either Google it or [try out this link explaining how to do so](http://lmgtfy.com/?q=computercraft+how+do+i+download+from+pastebin%3F).
 
 ###Installation
 Graffiti automatically runs the setup when its "data folder" doesn't exist (e.g. when you run it for the first time).
