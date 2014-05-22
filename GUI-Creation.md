@@ -2,7 +2,12 @@ This section covers the basics of GUI creation and the explanation of objects an
 
 #Content
 * [[The Window Manager|GUI-Creation#The-Window-Manager]]
-	* [[Create new windows|GUI-Creation#Create-new-windows]]
+	* [[New window|GUI-Creation#New-window]]
+	* [[Rename window|GUI-Creation#Rename-window]]
+	* [[Edit window|GUI-Creation#Edit-window]]
+	* [[Delete window|GUI-Creation#Delete-window]]
+	* [[Set parent|GUI-Creation#Set-parent]]
+	* [[Startup Window|GUI-Creation#Startup-Window]]
 * [[The Window Editor|GUI-Creation#The-Window-Editor]]
 
 ##The Window Manager
@@ -10,12 +15,26 @@ This section covers the basics of GUI creation and the explanation of objects an
 
 The Window Manager is, as the name implies, your main tool to create, edit and delete your windows.
 
-###Create new windows
+###New window
 To create a new Window, you have to specify a name first. You can find the "Input" field in the upper right corner, above the "New" and "Rename" buttons.
 Enter a name for the new window, press enter and click the "New" button. Please note that you can't choose a name of a window that already exists.
 
+###Rename window
+This feature uses the same Input-object as the "New"-button. Just select a window, enter the new name and click the "Rename" button.
+**Note: This feature doesn't work with Graffiti v1.7! It will be fixed with version 1.8.**
+
+###Edit window
+You can switch to the [[window editor|GUI-Creation#The-Window-Editor]] by selecting an existing window and clicking the button "Edit".
+
+###Delete window
+Select the window that you want to delete and click the "Delete" button. (Why am I writing this?)
+
+###Set Parent
+You can switch to a windows' parent by clicking its "Back" button. To set the parent, you have to select a window, click the "Set Parent" button (it should turn green) and then select the window that should be the parent.
+
+###Startup Window
+This button is only important if you plan to use the [[preview mode|Getting-Started#running-the-editor]]. The startup window is simply the one that will be shown first when starting Graffiti without any parameters.
 
 ## The Window Editor
 You can use the Window Editor to create, edit and delete objects and change their attributes.
 
-TODO: continue!
