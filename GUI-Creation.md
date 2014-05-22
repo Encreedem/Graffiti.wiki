@@ -2,13 +2,13 @@ This section covers the basics of GUI creation and the explanation of objects an
 
 #Content
 * [The Window Manager](#the-window-manager)
-	* [[New window|#new-window]]
-	* [[Rename window|GUI-Creation#Rename-window]]
-	* [[Edit window|GUI-Creation#Edit-window]]
-	* [[Delete window|GUI-Creation#Delete-window]]
-	* [[Set parent|GUI-Creation#Set-parent]]
-	* [[Startup Window|GUI-Creation#Startup-Window]]
-* [[The Window Editor|GUI-Creation#The-Window-Editor]]
+	* [New window](#new-window)
+	* [Rename window](#Rename-window)
+	* [Edit window](#Edit-window)
+	* [Delete window](#Delete-window)
+	* [Set parent](#Set-parent)
+	* [Startup Window](#Startup-Window)
+* [The Window Editor](#The-Window-Editor)
 
 ##The Window Manager
 ![The Graffiti Window Manager](http://i.imgur.com/K3MHO6X.png)
