@@ -2,7 +2,7 @@ This section covers the basics of GUI creation and the explanation of objects an
 
 #Content
 * [The Window Manager](#the-window-manager)
-	* [[New window|GUI-Creation#New-window]]
+	* [[New window|#new-window]]
 	* [[Rename window|GUI-Creation#Rename-window]]
 	* [[Edit window|GUI-Creation#Edit-window]]
 	* [[Delete window|GUI-Creation#Delete-window]]
