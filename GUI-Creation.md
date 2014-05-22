@@ -1,7 +1,7 @@
 This section covers the basics of GUI creation and the explanation of objects and their attributes. If you already know how to make a GUI using Graffiti then you can skip to the [[API usage|Graffiti-API-Usage]].
 
 #Content
-* [[The Window Manager|GUI-Creation#The-Window-Manager]]
+* [The Window Manager](#the-window-manager)
 	* [[New window|GUI-Creation#New-window]]
 	* [[Rename window|GUI-Creation#Rename-window]]
 	* [[Edit window|GUI-Creation#Edit-window]]
