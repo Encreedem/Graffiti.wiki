@@ -7,11 +7,11 @@ This section covers the basics of GUI creation and the explanation of objects an
 	* [Edit window](#edit-window)
 	* [Delete window](#delete-window)
 	* [Set parent](#set-parent)
-	* [Startup Window](#startup-Window)
+	* [Startup Window](#startup-window)
 * [The Window Editor](#the-window-editor)
 
 ##The Window Manager
-![The Graffiti Window Manager](http://i.imgur.com/K3MHO6X.png)
+![The Graffiti Window Manager](http://i.imgur.com/K3MHO6X.png?1)
 
 The Window Manager is, as the name implies, your main tool to create, edit and delete your windows.
 
@@ -20,7 +20,7 @@ To create a new Window, you have to specify a name first. You can find the "Inpu
 Enter a name for the new window, press enter and click the "New" button. Please note that you can't choose a name of a window that already exists.
 
 ###Rename window
-This feature uses the same Input-object as the "New"-button. Just select a window, enter the new name and click the "Rename" button.
+This feature uses the same Input-object as the "New"-button. Just select a window, enter the new name and click the "Rename" button.  
 **Note: This feature doesn't work with Graffiti v1.7! It will be fixed with version 1.8.**
 
 ###Edit window
@@ -35,6 +35,18 @@ You can switch to a windows' parent by clicking its "Back" button. To set the pa
 ###Startup Window
 This button is only important if you plan to use the [[preview mode|Getting-Started#running-the-editor]]. The startup window is simply the one that will be shown first when starting Graffiti without any parameters.
 
-## The Window Editor
+##The Window Editor
+![The Window Editor](http://i.imgur.com/2SDCmL5.png?1)
 You can use the Window Editor to create, edit and delete objects and change their attributes.
 
+###New object
+To add an object to the current window, simply click any free pixel and a list of available objects should appear (see image above). Add an object by clicking one of the list items.
+
+###Moving and scaling
+TODO
+
+###Delete objects
+TODO
+
+###Default buttons
+TODO
