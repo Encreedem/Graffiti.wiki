@@ -43,10 +43,10 @@ You can use the Window Editor to create, edit and delete objects and change thei
 To add an object to the current window, simply click any free pixel and a list of available objects should appear (see image above). Add an object by clicking one of the list items.
 
 ###Moving and scaling
-TODO
+Select an object by clicking it. After that you should see at least one differently colored pixel: the "Move" pixel (default: magenta). Some objects can be scaled and have a "Scale" pixel (default: "pink"). You can manipulate an objects' location or size by clicking the corresponding pixel and then clicking the new location or by dragging it.
 
 ###Delete objects
-TODO
+Right click an object click "Delete" in the appearing list. If you edit a window via your monitor then double-click the same pixel to open said list.
 
 ###Default buttons
-TODO
+The default buttons are the small buttons in the corners of the window.
